@@ -102,11 +102,4 @@ I work across the stack: React and Next.js on the frontend, TypeScript everywher
 - 1st Place — SMBT Hackathon, Gwalior
 - 1st Place — Kronos Inter-College Hackathon
 - Runner-up (4th overall) — Avalanche Team1 Hackathon, Delhi
-
-## License
-
-MIT.
-
----
-
 Designed & Built by [Ritik Kharya](https://ritikdev.vercel.app)
