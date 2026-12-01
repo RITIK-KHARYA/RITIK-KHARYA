@@ -1,41 +1,113 @@
-# Ritik Kharya - Portfolio
-
-Hi, I'm Ritik — a fullstack developer and software engineer. Source for my personal portfolio, built with Next.js, React, and TypeScript.
-
-Live: [ritikdev.vercel.app](https://ritikdev.vercel.app)
-
-## Personal Projects (My Work)
-
-- **Shadcncanvas** — drag-and-drop visual builder for shadcn/ui; export production-ready React ([live](https://shadcncanvas.vercel.app))
-- **Leafra** — chat with your PDFs via a RAG pipeline over vector search ([live](https://leafra-eight.vercel.app))
-- **GoBouncer** — self-hosted rate limiting API in Go + Redis (sliding window, GCRA, Prometheus)
-- **GoBouncer SDK** — drop-in Node/Python SDK with Express, Hono, Fastify, Koa, Elysia middleware
-- **Dotty** — turns images and video into ASCII art (Go engine, React frontend)
-- **go-code-chunk** — semantic code chunking in Go (Tree-sitter AST, for LLM context) — in progress
-- **Diarycover** — microblogging site to share thoughts ([live](https://diarycover.vercel.app))
-
-## GitHub Projects
-
-Active repos and contributions on GitHub:
-
-- GitHub: [github.com/RITIK-KHARYA](https://github.com/RITIK-KHARYA)
-- Repos: [github.com/RITIK-KHARYA?tab=repositories](https://github.com/RITIK-KHARYA?tab=repositories)
-
-## Open Source
-
-Contributions to open-source projects, including:
-
-- **Plura** — AI agents that automate tasks across platforms (contribution)
-- **Plura Docs** — documentation site and API reference for Plura (contribution)
-- **Akash Network Website** — contributor to the marketing site of Akash Network, an open-source cloud marketplace
-
-Contributions, issues, and feature requests are welcome on this repo. See the [issues page](https://github.com/RITIK-KHARYA/portfolio/issues). Open an issue first for big changes.
-
-## Get in Touch
-
-- GitHub: [github.com/RITIK-KHARYA](https://github.com/RITIK-KHARYA)
-- Twitter: [@kharyaritik](https://twitter.com/kharyaritik)
-- LinkedIn: [linkedin.com/in/ritikkharya](https://linkedin.com/in/ritikkharya)
-- Portfolio : [ritikdev.vercel.app](https://ritikdev.vercel.app)
+title: Ritik Kharya — Portfolio
+description: Full-stack developer building fast, accessible web apps and open-source tooling.
 
 
+Ritik Kharya
+
+Hi, I'm Ritik — a fullstack developer and software engineer based in India. I build fast, clean, and accessible web apps, and open-source tooling that other developers use.
+
+ritikdev.vercel.app
+
+Quick facts
+
+- Location: Gwalior, Madhya Pradesh, India
+- Education: B.Tech in Computer Science, ITM Gwalior (expected 2027)
+- Currently: Full Stack Developer
+- Open source: 2 years building Go and TypeScript tools for developers
+
+My work
+
+I work across the stack: React and Next.js on the frontend, TypeScript everywhere, and Tailwind CSS with Radix UI for the interface. I care about performance, good UX, and maintainable code. The portfolio site itself features a blog, an experience page, a GitHub contribution graph, and Cal.com scheduling.
+
+Stack: Next.js 15 · React 18 · TypeScript · Tailwind CSS · Framer Motion · Radix UI · Bun
+
+Projects
+
+- Shadcncanvas — drag-and-drop visual builder for shadcn/ui. Wire components on a canvas and export production-ready React. Hackathon winner (1st place). Live · GitHub
+- Leafra — chat with your PDFs. A RAG pipeline over vector search with grounded answers. Vercel AI SDK for streaming + BullMQ for uploads. Live · GitHub
+- GoBouncer — a Redis-backed rate-limiting API in Go and Lua (atomic GCRA and sliding window), multi-dimensional policy-based limiting, and Prometheus metrics. GitHub
+- GoBouncer SDK — a drop-in Node and Python SDK with middleware for Express, Hono, Fastify, Koa, and Elysia. GitHub
+- Dotty — turns images and video into ASCII art. Go engine with a React frontend. GitHub
+- go-code-chunk — semantic code chunking in Go using Tree-sitter AST for LLM context. Detects language, parses, extracts, builds a scope tree, and chunks. Streaming and batch, with a CLI. GitHub
+- Diarycover — a microblogging site to share thoughts and connect with people. Live · GitHub
+
+Open source
+
+My projects
+
+- Shadcncanvas — visual builder for shadcn/ui (GitHub)
+- Leafra — RAG pipeline for PDF chat (GitHub)
+- GoBouncer — Redis-backed rate-limiting API (GitHub)
+- GoBouncer SDK — Node and Python middleware for GoBouncer (GitHub)
+- Dotty — image and video to ASCII art (GitHub)
+- go-code-chunk — Tree-sitter code chunking for LLM context (GitHub)
+- Diarycover — microblogging site (GitHub)
+
+Contributions to other projects
+
+- mainplane — agent harness. Opened and commented on 6 issues, submitted pull requests.
+- headscale — Tailscale control server clone. Opened 2 issues, commented, and submitted a pull request.
+- hono — web framework. Opened and commented on 2 issues.
+- agent-router — agent routing library. Opened 2 issues.
+- ToolJet — marketplace plugin and database component. Opened and commented on 2 issues.
+
+GitHub
+
+33 public repositories.
+
+- shadcncanvas — visual builder for shadcn/ui (8 stars)
+- gobouncer — Redis-backed rate limiter (2 stars)
+- gobouncer-package — Node/Python SDK (3 stars)
+- leafra — RAG PDF chat system (1 star)
+- dotty — image/video to ASCII art
+- go-code-chunk — Tree-sitter code chunker
+- diary — microblogging site
+- plura — AI agents (fork)
+- docs — Plura documentation (fork)
+- website — Akash Network Website (fork)
+- mainplane — agent ecosystem (fork)
+- headscale — Tailscale control server (fork)
+- getty-turborepo — chat workspace (1 star)
+- getty-2.O- — socket.io chat space
+- dicedb — key/value engine (fork)
+- ToolJet — enterprise app generator (fork)
+- Conn4ct — TypeScript project
+- pblnew — TypeScript project
+- Plus 33 more.
+
+Contact
+
+- GitHub: github.com/RITIK-KHARYA
+- LinkedIn: linkedin.com/in/ritikkharya
+- X (Twitter): @kharyaritik
+- Email: ritikkharya05@gmail.com
+- Portfolio: ritikdev.vercel.app
+
+Skills
+
+Languages: JavaScript, TypeScript, C++, Go
+
+Frontend: React, Vite, Tailwind CSS, React Hook Form, Zod, shadcn/ui
+
+Tools & data fetching: TanStack Router, TanStack Query, Zustand, Context API, Axios, Git, GitHub Actions, ESLint, Docker
+
+Backend & APIs: Node.js, Bun, Hono.js, Express.js, BullMQ, Socket.IO, REST, Scalar, Postman, Fern
+
+Databases: PostgreSQL, Neon, Supabase, MongoDB, Redis, Upstash, Prisma, Drizzle ORM, Cloudinary, UploadThing
+
+Experience
+
+- Full Stack Developer — Hooman Digital (Jan 2026 – Feb 2026, Remote): Revamped engineering landing pages; built programmatic SEO (search visibility ~2x); introduced micro-animations and SVG animation.
+- Full Stack Developer — YouthSpire (Feb 2025 – Jun 2025, Remote): Migrated JavaScript to TypeScript (runtime errors down 35%); integrated Cloudinary; built a community section (engagement up 28%); introduced TanStack Query (redundant API calls down 40%); reduced latency by ~30%.
+- Frontend Developer — KeizerWorks / Edulume (Jul 2025 – Jan 2026, Remote): Architected a centralized API call system (performance up to ~10x); implemented caching; redesigned authentication with CSRF protection and session handling; delivered responsive, pixel-perfect UI.
+- Technical Lead — GDSC (Nov 2025 – Present, Gwalior): Leading the developer-students community.
+
+Hackathons
+
+- 1st Place — SMBT Hackathon, Gwalior
+- 1st Place — Kronos Inter-College Hackathon
+- Runner-up (4th overall) — Avalanche Team1 Hackathon, Delhi
+
+License
+
+MIT.
