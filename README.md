@@ -1,10 +1,4 @@
----
-title: Ritik Kharya — Portfolio
-description: Full-stack developer building fast, accessible web apps and open-source tooling.
----
-
-# Ritik Kharya
-
+## Ritik Kharya
 Hi, I'm Ritik — a fullstack developer and software engineer based in India. I build fast, clean, and accessible web apps, and open-source tooling that other developers use.
 
 [ritikdev.vercel.app](https://ritikdev.vercel.app)
